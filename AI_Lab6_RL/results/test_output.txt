@@ -1,0 +1,45 @@
+
+Task 4 - single-robot environment (position set explicitly, one action):
+  [PASS] (0, 0)    up -> (0, 0), r=-1.0, term=False, trunc=False  (expected (0, 0), r=-1.0, term=False)
+  [PASS] (1, 1) right -> (1, 1), r=-1.0, term=False, trunc=False  (expected (1, 1), r=-1.0, term=False)
+  [PASS] (2, 1) right -> (2, 2), r=-0.1, term=False, trunc=False  (expected (2, 2), r=-0.1, term=False)
+  [PASS] (2, 1)  wait -> (2, 1), r=-0.1, term=False, trunc=False  (expected (2, 1), r=-0.1, term=False)
+  [PASS] (2, 3) right -> (2, 4), r=+10.0, term=True, trunc=False  (expected (2, 4), r=+10.0, term=True)
+  [PASS] always-wait rollout stops after 40 steps with truncation (not termination)  (steps=40 timeout=True success=False)
+  [PASS] step counter 39 -> 40 reports truncated=True, terminated=False
+  [PASS] goal reached on step 40 -> terminated=True, truncated=False
+
+Task 4 - synthetic Q-learning updates (alpha=0.2, gamma=0.95):
+  [PASS] non-terminal r=1, max Q(s',.)=2: target=2.9000, new Q=0.9000  (expected 2.9, 0.9)
+  [PASS] non-terminal r=1, max Q(s',.)=2: no other Q entry changed
+  [PASS] terminal     r=5 (next value ignored): target=5.0000, new Q=1.3200  (expected 5.0, 1.32)
+  [PASS] terminal     r=5 (next value ignored): no other Q entry changed
+  [PASS] truncated    r=1, max Q(s',.)=2 (bootstraps): target=2.9000, new Q=0.9000  (expected 2.9, 0.9)
+  [PASS] truncated    r=1, max Q(s',.)=2 (bootstraps): no other Q entry changed
+
+Task 6 - DQN loss on a batch with hand-computable targets (gamma=0.95):
+  [PASS] targets = [2.9, 5.0, 2.9]  (expected [2.9, 5.0, 2.9])
+  [PASS] Q_theta(s, a_recorded) = [0.4, 1.0, -0.5]  (gather() picks the recorded action, not the argmax (which would be 1.0))
+  [PASS] loss = 11.2700  (expected 11.2700)
+  [PASS] targets carry no gradient (computed under torch.no_grad)
+  [PASS] no gradient reaches the target network
+  [PASS] online output-bias gradient = [0.0, -1.6667, -2.6667, -2.2667, 0.0]  (non-zero only for the recorded actions 1, 2, 3)
+  [PASS] terminal target ignores next-state value (still 5.0 when max Q' = 100)
+  [PASS] network shape 25 -> 64 -> 64 -> 5, linear output
+
+Task 7 - two-robot simultaneous movement and collisions:
+  [PASS] same-cell collision at door (2,2): (2, 1),(2, 3) -> ((2, 1), (2, 3)), r=-10.0, term=True  (expected ((2, 1), (2, 3)), r=-10.0, term=True)
+  [PASS] swap collision: (2, 1),(2, 2) -> ((2, 1), (2, 2)), r=-10.0, term=True  (expected ((2, 1), (2, 2)), r=-10.0, term=True)
+  [PASS] A follows B into vacated cell (allowed): (2, 1),(2, 2) -> ((2, 2), (2, 3)), r=-0.1, term=False  (expected ((2, 2), (2, 3)), r=-0.1, term=False)
+  [PASS] A moves up, B waits in the door: (2, 1),(2, 2) -> ((1, 1), (2, 2)), r=-0.1, term=False  (expected ((1, 1), (2, 2)), r=-0.1, term=False)
+  [PASS] A enters waiting B's cell -> collision: (2, 1),(2, 2) -> ((2, 1), (2, 2)), r=-10.0, term=True  (expected ((2, 1), (2, 2)), r=-10.0, term=True)
+  [PASS] A enters cell of B that bumped obstacle: (2, 1),(2, 2) -> ((2, 1), (2, 2)), r=-10.0, term=True  (expected ((2, 1), (2, 2)), r=-10.0, term=True)
+  [PASS] two invalid moves: -0.1 - 2: (0, 0),(4, 4) -> ((0, 0), (4, 4)), r=-2.1, term=False  (expected ((0, 0), (4, 4)), r=-2.1, term=False)
+  [PASS] A arrives at (2,4): r=+4.9 (expect -0.1 + 5 = +4.9), k=1
+  [PASS] A at goal asked to move left stays at (2, 4), r=-0.1 (no repeated +5)
+  [PASS] A at goal asked to move off-grid: not counted invalid, r=-0.1
+  [PASS] B arrives (both home): r=+9.9 (expect -0.1 + 5 + 5 = +9.9), terminated=True
+  [PASS] B moves into parked A's cell -> collision -10
+  [PASS] both robots wait forever: no collision, truncated after 40 joint steps, NOT success
+
+ALL TESTS PASSED

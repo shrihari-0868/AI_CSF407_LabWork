@@ -1,0 +1,28 @@
+{
+  "seed": 3,
+  "total_steps": 60000,
+  "episodes": 1909,
+  "optimizer_updates": 14876,
+  "train_success_last100": 0.05,
+  "train_collision_last100": 0.13,
+  "train_timeout_last100": 0.82,
+  "first_success_episode": 60,
+  "greedy_default": {
+    "success": false,
+    "collision": false,
+    "timeout": true,
+    "steps": 40,
+    "invalid_moves": 0,
+    "return": 1.0000000000000002
+  },
+  "greedy_default_table": "  t |   A pos |   B pos | A action | B action | reward\n  0 |  (2, 0) |  (2, 4) |        - |        - |\n  1 |  (1, 0) |  (2, 3) |       up |     left | -0.1\n  2 |  (2, 0) |  (2, 2) |     down |     left | -0.1\n  3 |  (3, 0) |  (2, 1) |     down |     left | -0.1\n  4 |  (4, 0) |  (2, 0) |     down |     left | +4.9\n  5 |  (4, 0) |  (2, 0) |     wait |       up | -0.1\n  6 |  (4, 0) |  (2, 0) |     wait |       up | -0.1\n  7 |  (4, 0) |  (2, 0) |     wait |       up | -0.1\n  8 |  (4, 0) |  (2, 0) |     wait |       up | -0.1\n  9 |  (4, 0) |  (2, 0) |     wait |       up | -0.1\n 10 |  (4, 0) |  (2, 0) |     wait |       up | -0.1\n 11 |  (4, 0) |  (2, 0) |     wait |       up | -0.1\n 12 |  (4, 0) |  (2, 0) |     wait |       up | -0.1\n 13 |  (4, 0) |  (2, 0) |     wait |       up | -0.1\n 14 |  (4, 0) |  (2, 0) |     wait |       up | -0.1\n 15 |  (4, 0) |  (2, 0) |     wait |       up | -0.1\n 16 |  (4, 0) |  (2, 0) |     wait |       up | -0.1\n 17 |  (4, 0) |  (2, 0) |     wait |       up | -0.1\n 18 |  (4, 0) |  (2, 0) |     wait |       up | -0.1\n 19 |  (4, 0) |  (2, 0) |     wait |       up | -0.1\n 20 |  (4, 0) |  (2, 0) |     wait |       up | -0.1\n 21 |  (4, 0) |  (2, 0) |     wait |       up | -0.1\n 22 |  (4, 0) |  (2, 0) |     wait |       up | -0.1\n 23 |  (4, 0) |  (2, 0) |     wait |       up | -0.1\n 24 |  (4, 0) |  (2, 0) |     wait |       up | -0.1\n 25 |  (4, 0) |  (2, 0) |     wait |       up | -0.1\n 26 |  (4, 0) |  (2, 0) |     wait |       up | -0.1\n 27 |  (4, 0) |  (2, 0) |     wait |       up | -0.1\n 28 |  (4, 0) |  (2, 0) |     wait |       up | -0.1\n 29 |  (4, 0) |  (2, 0) |     wait |       up | -0.1\n 30 |  (4, 0) |  (2, 0) |     wait |       up | -0.1\n 31 |  (4, 0) |  (2, 0) |     wait |       up | -0.1\n 32 |  (4, 0) |  (2, 0) |     wait |       up | -0.1\n 33 |  (4, 0) |  (2, 0) |     wait |       up | -0.1\n 34 |  (4, 0) |  (2, 0) |     wait |       up | -0.1\n 35 |  (4, 0) |  (2, 0) |     wait |       up | -0.1\n 36 |  (4, 0) |  (2, 0) |     wait |       up | -0.1\n 37 |  (4, 0) |  (2, 0) |     wait |       up | -0.1\n 38 |  (4, 0) |  (2, 0) |     wait |       up | -0.1\n 39 |  (4, 0) |  (2, 0) |     wait |       up | -0.1\n 40 |  (4, 0) |  (2, 0) |     wait |       up | -0.1",
+  "greedy_A00_B44": {
+    "success": false,
+    "collision": false,
+    "timeout": true,
+    "steps": 40,
+    "invalid_moves": 0,
+    "return": -4.0
+  },
+  "greedy_A00_B44_table": "  t |   A pos |   B pos | A action | B action | reward\n  0 |  (0, 0) |  (4, 4) |        - |        - |\n  1 |  (0, 1) |  (4, 3) |    right |     left | -0.1\n  2 |  (0, 0) |  (4, 4) |     left |    right | -0.1\n  3 |  (0, 1) |  (4, 3) |    right |     left | -0.1\n  4 |  (0, 0) |  (4, 4) |     left |    right | -0.1\n  5 |  (0, 1) |  (4, 3) |    right |     left | -0.1\n  6 |  (0, 0) |  (4, 4) |     left |    right | -0.1\n  7 |  (0, 1) |  (4, 3) |    right |     left | -0.1\n  8 |  (0, 0) |  (4, 4) |     left |    right | -0.1\n  9 |  (0, 1) |  (4, 3) |    right |     left | -0.1\n 10 |  (0, 0) |  (4, 4) |     left |    right | -0.1\n 11 |  (0, 1) |  (4, 3) |    right |     left | -0.1\n 12 |  (0, 0) |  (4, 4) |     left |    right | -0.1\n 13 |  (0, 1) |  (4, 3) |    right |     left | -0.1\n 14 |  (0, 0) |  (4, 4) |     left |    right | -0.1\n 15 |  (0, 1) |  (4, 3) |    right |     left | -0.1\n 16 |  (0, 0) |  (4, 4) |     left |    right | -0.1\n 17 |  (0, 1) |  (4, 3) |    right |     left | -0.1\n 18 |  (0, 0) |  (4, 4) |     left |    right | -0.1\n 19 |  (0, 1) |  (4, 3) |    right |     left | -0.1\n 20 |  (0, 0) |  (4, 4) |     left |    right | -0.1\n 21 |  (0, 1) |  (4, 3) |    right |     left | -0.1\n 22 |  (0, 0) |  (4, 4) |     left |    right | -0.1\n 23 |  (0, 1) |  (4, 3) |    right |     left | -0.1\n 24 |  (0, 0) |  (4, 4) |     left |    right | -0.1\n 25 |  (0, 1) |  (4, 3) |    right |     left | -0.1\n 26 |  (0, 0) |  (4, 4) |     left |    right | -0.1\n 27 |  (0, 1) |  (4, 3) |    right |     left | -0.1\n 28 |  (0, 0) |  (4, 4) |     left |    right | -0.1\n 29 |  (0, 1) |  (4, 3) |    right |     left | -0.1\n 30 |  (0, 0) |  (4, 4) |     left |    right | -0.1\n 31 |  (0, 1) |  (4, 3) |    right |     left | -0.1\n 32 |  (0, 0) |  (4, 4) |     left |    right | -0.1\n 33 |  (0, 1) |  (4, 3) |    right |     left | -0.1\n 34 |  (0, 0) |  (4, 4) |     left |    right | -0.1\n 35 |  (0, 1) |  (4, 3) |    right |     left | -0.1\n 36 |  (0, 0) |  (4, 4) |     left |    right | -0.1\n 37 |  (0, 1) |  (4, 3) |    right |     left | -0.1\n 38 |  (0, 0) |  (4, 4) |     left |    right | -0.1\n 39 |  (0, 1) |  (4, 3) |    right |     left | -0.1\n 40 |  (0, 0) |  (4, 4) |     left |    right | -0.1"
+}

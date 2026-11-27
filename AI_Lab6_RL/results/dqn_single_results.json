@@ -1,0 +1,81 @@
+{
+  "seed": 7,
+  "total_steps": 12000,
+  "episodes": 1266,
+  "optimizer_updates": 2876,
+  "train_success_last50": 1.0,
+  "first_success_episode": 10,
+  "greedy_default": {
+    "success": true,
+    "timeout": false,
+    "steps": 4,
+    "invalid_moves": 0,
+    "return": 9.7
+  },
+  "greedy_default_path": [
+    [
+      2,
+      0
+    ],
+    [
+      2,
+      1
+    ],
+    [
+      2,
+      2
+    ],
+    [
+      2,
+      3
+    ],
+    [
+      2,
+      4
+    ]
+  ],
+  "greedy_00": {
+    "success": true,
+    "timeout": false,
+    "steps": 6,
+    "invalid_moves": 0,
+    "return": 9.5
+  },
+  "greedy_00_path": [
+    [
+      0,
+      0
+    ],
+    [
+      1,
+      0
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      2,
+      1
+    ],
+    [
+      2,
+      2
+    ],
+    [
+      2,
+      3
+    ],
+    [
+      2,
+      4
+    ]
+  ],
+  "Q_at_start": [
+    7.328999996185303,
+    6.966000080108643,
+    6.678999900817871,
+    8.29800033569336,
+    7.668000221252441
+  ]
+}

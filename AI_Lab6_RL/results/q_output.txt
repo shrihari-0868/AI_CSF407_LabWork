@@ -1,0 +1,7 @@
+Greedy Q-policy from (2,0): success=True timeout=False steps=4 invalid=0 return=9.70
+  path: (2, 0) -> (2, 1) -> (2, 2) -> (2, 3) -> (2, 4)
+Greedy Q-policy from (0,0): success=True timeout=False steps=6 invalid=0 return=9.50
+  path: (0, 0) -> (1, 0) -> (2, 0) -> (2, 1) -> (2, 2) -> (2, 3) -> (2, 4)
+Random policy (100 episodes): {'episodes': 100, 'success_frac': 0.18, 'timeout_frac': 0.82, 'mean_steps_successful': 26.944444444444443, 'mean_invalid_moves': 9.86}
+seed 7: eps=0 -> {'eps0_train_success_rate': 0.998, 'eps0_first_success_episode': 2, 'eps0_greedy': {'success': True, 'steps': 4, 'invalid_moves': 0}, 'eps0_greedy_from_00': {'success': False, 'steps': 40, 'invalid_moves': 0}, 'epsgreedy_greedy_from_00': {'success': True, 'steps': 6, 'invalid_moves': 0}, 'epsgreedy_train_success_rate': 0.8893333333333333, 'epsgreedy_greedy': {'success': True, 'steps': 4, 'invalid_moves': 0}, 'eps0_states_visited': 15, 'epsgreedy_states_visited': 20}
+seed 11: eps=0 -> {'eps0_train_success_rate': 0.998, 'eps0_first_success_episode': 2, 'eps0_greedy': {'success': True, 'steps': 4, 'invalid_moves': 0}, 'eps0_greedy_from_00': {'success': False, 'steps': 40, 'invalid_moves': 0}, 'epsgreedy_greedy_from_00': {'success': True, 'steps': 6, 'invalid_moves': 0}, 'epsgreedy_train_success_rate': 0.8966666666666666, 'epsgreedy_greedy': {'success': True, 'steps': 4, 'invalid_moves': 0}, 'eps0_states_visited': 14, 'epsgreedy_states_visited': 20}

@@ -1,0 +1,153 @@
+{
+  "q_learning": {
+    "seed": 7,
+    "episodes": 1500,
+    "alpha": 0.2,
+    "gamma": 0.95,
+    "train_success_last100": 1.0,
+    "train_return_last100": 9.654000000000003,
+    "first_success_episode": 29,
+    "greedy_default": {
+      "success": true,
+      "timeout": false,
+      "steps": 4,
+      "invalid_moves": 0,
+      "return": 9.7
+    },
+    "greedy_default_path": [
+      [
+        2,
+        0
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        2
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        4
+      ]
+    ],
+    "greedy_default_actions": [
+      "right",
+      "right",
+      "right",
+      "right"
+    ],
+    "greedy_00": {
+      "success": true,
+      "timeout": false,
+      "steps": 6,
+      "invalid_moves": 0,
+      "return": 9.5
+    },
+    "greedy_00_path": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        2
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        4
+      ]
+    ],
+    "greedy_Q_at_start": [
+      7.285,
+      7.285,
+      6.874,
+      8.288,
+      7.774
+    ]
+  },
+  "random_policy": {
+    "episodes": 100,
+    "success_frac": 0.18,
+    "timeout_frac": 0.82,
+    "mean_steps_successful": 26.944444444444443,
+    "mean_invalid_moves": 9.86
+  },
+  "no_exploration": {
+    "7": {
+      "eps0_train_success_rate": 0.998,
+      "eps0_first_success_episode": 2,
+      "eps0_greedy": {
+        "success": true,
+        "steps": 4,
+        "invalid_moves": 0
+      },
+      "eps0_greedy_from_00": {
+        "success": false,
+        "steps": 40,
+        "invalid_moves": 0
+      },
+      "epsgreedy_greedy_from_00": {
+        "success": true,
+        "steps": 6,
+        "invalid_moves": 0
+      },
+      "epsgreedy_train_success_rate": 0.8893333333333333,
+      "epsgreedy_greedy": {
+        "success": true,
+        "steps": 4,
+        "invalid_moves": 0
+      },
+      "eps0_states_visited": 15,
+      "epsgreedy_states_visited": 20
+    },
+    "11": {
+      "eps0_train_success_rate": 0.998,
+      "eps0_first_success_episode": 2,
+      "eps0_greedy": {
+        "success": true,
+        "steps": 4,
+        "invalid_moves": 0
+      },
+      "eps0_greedy_from_00": {
+        "success": false,
+        "steps": 40,
+        "invalid_moves": 0
+      },
+      "epsgreedy_greedy_from_00": {
+        "success": true,
+        "steps": 6,
+        "invalid_moves": 0
+      },
+      "epsgreedy_train_success_rate": 0.8966666666666666,
+      "epsgreedy_greedy": {
+        "success": true,
+        "steps": 4,
+        "invalid_moves": 0
+      },
+      "eps0_states_visited": 14,
+      "epsgreedy_states_visited": 20
+    }
+  }
+}

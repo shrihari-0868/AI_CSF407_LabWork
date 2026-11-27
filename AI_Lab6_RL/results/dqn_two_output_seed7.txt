@@ -1,0 +1,99 @@
+Training two-robot DQN (60000 steps, seed 7)
+  step   6000  eps=0.881  episodes=173  success(last50)=0.04  loss(last100)=0.8725
+  step  12000  eps=0.763  episodes=357  success(last50)=0.06  loss(last100)=1.4682
+  step  18000  eps=0.644  episodes=575  success(last50)=0.22  loss(last100)=2.4281
+  step  24000  eps=0.525  episodes=816  success(last50)=0.24  loss(last100)=2.8992
+  step  30000  eps=0.406  episodes=1036  success(last50)=0.24  loss(last100)=2.6542
+  step  36000  eps=0.288  episodes=1243  success(last50)=0.16  loss(last100)=2.3603
+  step  42000  eps=0.169  episodes=1429  success(last50)=0.06  loss(last100)=1.3845
+  step  48000  eps=0.050  episodes=1604  success(last50)=0.02  loss(last100)=0.7825
+  step  54000  eps=0.050  episodes=1762  success(last50)=0.00  loss(last100)=0.3553
+  step  60000  eps=0.050  episodes=1921  success(last50)=0.08  loss(last100)=0.2220
+
+Greedy joint rollout [default] -> {'success': False, 'collision': False, 'timeout': True, 'steps': 40, 'invalid_moves': 0, 'return': 1.0000000000000002}
+  t |   A pos |   B pos | A action | B action | reward
+  0 |  (2, 0) |  (2, 4) |        - |        - |
+  1 |  (2, 1) |  (3, 4) |    right |     down | -0.1
+  2 |  (2, 2) |  (3, 3) |    right |     left | -0.1
+  3 |  (2, 3) |  (3, 3) |    right |     wait | -0.1
+  4 |  (2, 4) |  (3, 3) |    right |     wait | +4.9
+  5 |  (2, 4) |  (2, 3) |     wait |       up | -0.1
+  6 |  (2, 4) |  (1, 3) |     left |       up | -0.1
+  7 |  (2, 4) |  (1, 3) |    right |     wait | -0.1
+  8 |  (2, 4) |  (1, 3) |    right |     wait | -0.1
+  9 |  (2, 4) |  (1, 3) |    right |     wait | -0.1
+ 10 |  (2, 4) |  (1, 3) |    right |     wait | -0.1
+ 11 |  (2, 4) |  (1, 3) |    right |     wait | -0.1
+ 12 |  (2, 4) |  (1, 3) |    right |     wait | -0.1
+ 13 |  (2, 4) |  (1, 3) |    right |     wait | -0.1
+ 14 |  (2, 4) |  (1, 3) |    right |     wait | -0.1
+ 15 |  (2, 4) |  (1, 3) |    right |     wait | -0.1
+ 16 |  (2, 4) |  (1, 3) |    right |     wait | -0.1
+ 17 |  (2, 4) |  (1, 3) |    right |     wait | -0.1
+ 18 |  (2, 4) |  (1, 3) |    right |     wait | -0.1
+ 19 |  (2, 4) |  (1, 3) |    right |     wait | -0.1
+ 20 |  (2, 4) |  (1, 3) |    right |     wait | -0.1
+ 21 |  (2, 4) |  (1, 3) |    right |     wait | -0.1
+ 22 |  (2, 4) |  (1, 3) |    right |     wait | -0.1
+ 23 |  (2, 4) |  (1, 3) |    right |     wait | -0.1
+ 24 |  (2, 4) |  (1, 3) |    right |     wait | -0.1
+ 25 |  (2, 4) |  (1, 3) |    right |     wait | -0.1
+ 26 |  (2, 4) |  (1, 3) |    right |     wait | -0.1
+ 27 |  (2, 4) |  (1, 3) |    right |     wait | -0.1
+ 28 |  (2, 4) |  (1, 3) |    right |     wait | -0.1
+ 29 |  (2, 4) |  (1, 3) |    right |     wait | -0.1
+ 30 |  (2, 4) |  (1, 3) |    right |     wait | -0.1
+ 31 |  (2, 4) |  (1, 3) |    right |     wait | -0.1
+ 32 |  (2, 4) |  (1, 3) |    right |     wait | -0.1
+ 33 |  (2, 4) |  (1, 3) |    right |     wait | -0.1
+ 34 |  (2, 4) |  (1, 3) |    right |     wait | -0.1
+ 35 |  (2, 4) |  (1, 3) |    right |     wait | -0.1
+ 36 |  (2, 4) |  (1, 3) |    right |     wait | -0.1
+ 37 |  (2, 4) |  (1, 3) |    right |     wait | -0.1
+ 38 |  (2, 4) |  (1, 3) |    right |     wait | -0.1
+ 39 |  (2, 4) |  (1, 3) |    right |     wait | -0.1
+ 40 |  (2, 4) |  (1, 3) |    right |     wait | -0.1
+
+Greedy joint rollout [A00_B44] -> {'success': False, 'collision': False, 'timeout': True, 'steps': 40, 'invalid_moves': 1, 'return': 5.551115123125783e-17}
+  t |   A pos |   B pos | A action | B action | reward
+  0 |  (0, 0) |  (4, 4) |        - |        - |
+  1 |  (0, 1) |  (4, 4) |    right |     down | -1.1
+  2 |  (1, 1) |  (4, 4) |     down |     wait | -0.1
+  3 |  (2, 1) |  (3, 4) |     down |       up | -0.1
+  4 |  (2, 2) |  (3, 3) |    right |     left | -0.1
+  5 |  (2, 3) |  (3, 3) |    right |     wait | -0.1
+  6 |  (2, 4) |  (3, 3) |    right |     wait | +4.9
+  7 |  (2, 4) |  (2, 3) |     wait |       up | -0.1
+  8 |  (2, 4) |  (1, 3) |     left |       up | -0.1
+  9 |  (2, 4) |  (1, 3) |    right |     wait | -0.1
+ 10 |  (2, 4) |  (1, 3) |    right |     wait | -0.1
+ 11 |  (2, 4) |  (1, 3) |    right |     wait | -0.1
+ 12 |  (2, 4) |  (1, 3) |    right |     wait | -0.1
+ 13 |  (2, 4) |  (1, 3) |    right |     wait | -0.1
+ 14 |  (2, 4) |  (1, 3) |    right |     wait | -0.1
+ 15 |  (2, 4) |  (1, 3) |    right |     wait | -0.1
+ 16 |  (2, 4) |  (1, 3) |    right |     wait | -0.1
+ 17 |  (2, 4) |  (1, 3) |    right |     wait | -0.1
+ 18 |  (2, 4) |  (1, 3) |    right |     wait | -0.1
+ 19 |  (2, 4) |  (1, 3) |    right |     wait | -0.1
+ 20 |  (2, 4) |  (1, 3) |    right |     wait | -0.1
+ 21 |  (2, 4) |  (1, 3) |    right |     wait | -0.1
+ 22 |  (2, 4) |  (1, 3) |    right |     wait | -0.1
+ 23 |  (2, 4) |  (1, 3) |    right |     wait | -0.1
+ 24 |  (2, 4) |  (1, 3) |    right |     wait | -0.1
+ 25 |  (2, 4) |  (1, 3) |    right |     wait | -0.1
+ 26 |  (2, 4) |  (1, 3) |    right |     wait | -0.1
+ 27 |  (2, 4) |  (1, 3) |    right |     wait | -0.1
+ 28 |  (2, 4) |  (1, 3) |    right |     wait | -0.1
+ 29 |  (2, 4) |  (1, 3) |    right |     wait | -0.1
+ 30 |  (2, 4) |  (1, 3) |    right |     wait | -0.1
+ 31 |  (2, 4) |  (1, 3) |    right |     wait | -0.1
+ 32 |  (2, 4) |  (1, 3) |    right |     wait | -0.1
+ 33 |  (2, 4) |  (1, 3) |    right |     wait | -0.1
+ 34 |  (2, 4) |  (1, 3) |    right |     wait | -0.1
+ 35 |  (2, 4) |  (1, 3) |    right |     wait | -0.1
+ 36 |  (2, 4) |  (1, 3) |    right |     wait | -0.1
+ 37 |  (2, 4) |  (1, 3) |    right |     wait | -0.1
+ 38 |  (2, 4) |  (1, 3) |    right |     wait | -0.1
+ 39 |  (2, 4) |  (1, 3) |    right |     wait | -0.1
+ 40 |  (2, 4) |  (1, 3) |    right |     wait | -0.1

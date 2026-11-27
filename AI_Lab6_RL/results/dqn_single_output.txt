@@ -1,0 +1,15 @@
+Training single-robot DQN (12,000 steps, seed 7)
+  step   1200  eps=0.881  episodes=30  success(last50)=0.17  loss(last100)=0.5709
+  step   2400  eps=0.763  episodes=64  success(last50)=0.24  loss(last100)=0.0880
+  step   3600  eps=0.644  episodes=100  success(last50)=0.26  loss(last100)=0.2736
+  step   4800  eps=0.525  episodes=154  success(last50)=0.76  loss(last100)=0.5995
+  step   6000  eps=0.406  episodes=251  success(last50)=0.94  loss(last100)=0.3446
+  step   7200  eps=0.288  episodes=312  success(last50)=0.76  loss(last100)=0.0878
+  step   8400  eps=0.169  episodes=462  success(last50)=0.98  loss(last100)=0.0958
+  step   9600  eps=0.050  episodes=699  success(last50)=1.00  loss(last100)=0.0504
+  step  10800  eps=0.050  episodes=983  success(last50)=1.00  loss(last100)=0.0180
+  step  12000  eps=0.050  episodes=1266  success(last50)=1.00  loss(last100)=0.0064
+Greedy DQN from (2,0): success=True timeout=False steps=4 invalid=0 return=9.70
+  path: (2, 0) -> (2, 1) -> (2, 2) -> (2, 3) -> (2, 4)
+Greedy DQN from (0,0): success=True timeout=False steps=6 invalid=0 return=9.50
+  path: (0, 0) -> (1, 0) -> (1, 1) -> (2, 1) -> (2, 2) -> (2, 3) -> (2, 4)

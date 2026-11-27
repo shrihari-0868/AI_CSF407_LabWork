@@ -1,0 +1,28 @@
+{
+  "seed": 1,
+  "total_steps": 60000,
+  "episodes": 2002,
+  "optimizer_updates": 14876,
+  "train_success_last100": 0.86,
+  "train_collision_last100": 0.03,
+  "train_timeout_last100": 0.11,
+  "first_success_episode": 162,
+  "greedy_default": {
+    "success": true,
+    "collision": false,
+    "timeout": false,
+    "steps": 10,
+    "invalid_moves": 0,
+    "return": 14.0
+  },
+  "greedy_default_table": "  t |   A pos |   B pos | A action | B action | reward\n  0 |  (2, 0) |  (2, 4) |        - |        - |\n  1 |  (2, 1) |  (2, 3) |    right |     left | -0.1\n  2 |  (2, 2) |  (2, 4) |    right |    right | -0.1\n  3 |  (2, 3) |  (1, 4) |    right |       up | -0.1\n  4 |  (2, 4) |  (0, 4) |    right |       up | +4.9\n  5 |  (2, 4) |  (1, 4) |    right |     down | -0.1\n  6 |  (2, 4) |  (1, 3) |     down |     left | -0.1\n  7 |  (2, 4) |  (2, 3) |    right |     down | -0.1\n  8 |  (2, 4) |  (2, 2) |       up |     left | -0.1\n  9 |  (2, 4) |  (2, 1) |     wait |     left | -0.1\n 10 |  (2, 4) |  (2, 0) |    right |     left | +9.9",
+  "greedy_A00_B44": {
+    "success": true,
+    "collision": false,
+    "timeout": false,
+    "steps": 12,
+    "invalid_moves": 0,
+    "return": 13.8
+  },
+  "greedy_A00_B44_table": "  t |   A pos |   B pos | A action | B action | reward\n  0 |  (0, 0) |  (4, 4) |        - |        - |\n  1 |  (1, 0) |  (4, 3) |     down |     left | -0.1\n  2 |  (2, 0) |  (3, 3) |     down |       up | -0.1\n  3 |  (2, 1) |  (2, 3) |    right |       up | -0.1\n  4 |  (2, 2) |  (2, 4) |    right |    right | -0.1\n  5 |  (2, 3) |  (1, 4) |    right |       up | -0.1\n  6 |  (2, 4) |  (0, 4) |    right |       up | +4.9\n  7 |  (2, 4) |  (1, 4) |    right |     down | -0.1\n  8 |  (2, 4) |  (1, 3) |     down |     left | -0.1\n  9 |  (2, 4) |  (2, 3) |    right |     down | -0.1\n 10 |  (2, 4) |  (2, 2) |       up |     left | -0.1\n 11 |  (2, 4) |  (2, 1) |     wait |     left | -0.1\n 12 |  (2, 4) |  (2, 0) |    right |     left | +9.9"
+}
